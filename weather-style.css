@@ -68,3 +68,38 @@ h1 {
 #searchButton:hover {
     background-color: #0984e3;
 }
+
+.temperature {
+    font-size: 4em;
+    font-weight: bold;
+    color: #2d3436;
+    margin: 20px 0;
+}
+
+.description {
+    font-size: 1.4em;
+    color: #636e72;
+    margin-bottom: 30px;
+    text-transform: capitalize;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    background-color: rgba(116, 185, 255, .1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.detail-item {
+    text-align: left;
+}
+
+.label {
+    font-weight: bold;
+    color: #2d3436;
+    display: block;
+    margin-bottom: 5px;
+}
+
